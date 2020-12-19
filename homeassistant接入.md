@@ -19,7 +19,8 @@ zMOPS通过MQTT服务器接入ha.通过[MQTT配置](https://github.com/a2633063/
 ```
 switch:
   - platform: mqtt
-    name: 'zMOPS_MACMAC'
+    name: 'zmops_MACMAC'
+    unique_id: zmops_MACMAC
     state_topic: 'device/zmops/MACMAC/state'
     command_topic: 'device/zmops/MACMAC/set'
     payload_on: '{"mac":"MACMAC","on":1}'
